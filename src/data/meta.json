@@ -1,10 +1,18 @@
 {
   "election": "Présidentielle 2027",
   "firstRound": "2027-04-18",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-01",
   "provisional": true,
   "selection": "La liste réunit toutes les personnalités qui ont déclaré leur candidature (ou ont été désignées par leur parti) et qui sont testées dans au moins un sondage national de premier tour réalisé au cours des deux derniers mois (Ifop, Cluster17, OpinionWay, Elabe…).",
   "selectionSources": [
+    {
+      "label": "OpinionWay pour CNews, 25-26 novembre 2026",
+      "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
+    },
+    {
+      "label": "YouGov pour le HuffPost, 12-17 novembre 2026",
+      "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_Novembre_2026_17.11.2026.pdf"
+    },
     {
       "label": "LCP, liste des candidats déclarés et potentiels, 10 novembre 2026",
       "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
